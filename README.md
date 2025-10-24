@@ -1,5 +1,12 @@
 # DLS Calculator for Cricket (ODI & T20)
 
+## 🚀 Live App
+
+**You can use the live application here:**
+### [https://dls-calculator.streamlit.app/](https://dls-calculator.streamlit.app/)
+
+---
+
 A web application built with Streamlit that calculates revised targets and par scores for rain-affected limited-overs cricket matches using the Duckworth-Lewis-Stern (DLS) method.
 
 This app implements the **DLS Standard Edition**, which is the public version of the algorithm. It is a powerful tool for analyzing club, domestic, and amateur matches, as well as understanding how professional scores are calculated.
